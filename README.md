@@ -43,26 +43,26 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v1.7.2` (2026-10-26)
-- **Last commit**: 2026-11-12
+- **Last commit**: 2026-12-02
 
 ## Popularity
 
-- **Stars**: 7,271 · **Forks**: 257 · **Open issues**: 127 · **Contributors**: 6
+- **Stars**: 7,274 · **Forks**: 257 · **Open issues**: 127 · **Contributors**: 6
 
 ## Totals (cumulative)
 
-- **Releases**: 23 · **Merged PRs**: 87 · **Open PRs**: 11 · **Closed issues**: 113 · **Open issues**: 14 · **Commits**: 882
+- **Releases**: 23 · **Merged PRs**: 87 · **Open PRs**: 11 · **Closed issues**: 113 · **Open issues**: 14 · **Commits**: 883
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 0 | 0 | 2 | 0 | 2 | 2 |
-| last60d | 2026-10-02 | 1 | 4 | 4 | 1 | 3 | 12 |
-| 90d | 2026-09-02 | 1 | 4 | 5 | 1 | 3 | 13 |
-| last180d | 2026-06-04 | 2 | 8 | 6 | 3 | 3 | 21 |
-| 360d | 2025-12-06 | 5 | 20 | 10 | 8 | 4 | 51 |
-| last720d | 2024-12-11 | 13 | 43 | 11 | 31 | 9 | 132 |
+| 30d | 2026-11-03 | 0 | 0 | 2 | 0 | 2 | 3 |
+| last60d | 2026-10-04 | 1 | 4 | 4 | 1 | 3 | 13 |
+| 90d | 2026-09-04 | 1 | 4 | 5 | 1 | 3 | 14 |
+| last180d | 2026-06-06 | 2 | 8 | 6 | 3 | 3 | 22 |
+| 360d | 2025-12-08 | 5 | 20 | 10 | 8 | 4 | 52 |
+| last720d | 2024-12-13 | 13 | 43 | 11 | 31 | 9 | 133 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for nvitop lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261201.yml` · 2026-12-01T17:46:20Z._
+_Snapshot: `data/card/261203.yml` · 2026-12-03T00:05:27Z._
