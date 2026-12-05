@@ -47,7 +47,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 7,275 · **Forks**: 257 · **Open issues**: 127 · **Contributors**: 6
+- **Stars**: 7,278 · **Forks**: 257 · **Open issues**: 127 · **Contributors**: 6
 
 ## Totals (cumulative)
 
@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-04 | 0 | 0 | 2 | 0 | 2 | 3 |
-| last60d | 2026-10-05 | 1 | 4 | 4 | 1 | 3 | 13 |
-| 90d | 2026-09-05 | 1 | 4 | 5 | 1 | 3 | 14 |
-| last180d | 2026-06-07 | 2 | 8 | 6 | 3 | 3 | 22 |
-| 360d | 2025-12-09 | 4 | 20 | 10 | 8 | 4 | 52 |
-| last720d | 2024-12-14 | 13 | 43 | 11 | 31 | 9 | 133 |
+| 30d | 2026-11-05 | 0 | 0 | 2 | 0 | 2 | 3 |
+| last60d | 2026-10-06 | 1 | 4 | 4 | 1 | 3 | 13 |
+| 90d | 2026-09-06 | 1 | 4 | 5 | 1 | 3 | 14 |
+| last180d | 2026-06-08 | 2 | 8 | 6 | 3 | 3 | 22 |
+| 360d | 2025-12-10 | 4 | 20 | 10 | 8 | 4 | 52 |
+| last720d | 2024-12-15 | 13 | 43 | 11 | 31 | 9 | 133 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for nvitop lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261204.yml` · 2026-12-04T03:22:54Z._
+_Snapshot: `data/card/261205.yml` · 2026-12-05T09:11:44Z._
