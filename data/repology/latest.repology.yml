@@ -1,3 +1,14 @@
+- repo: nix_stable_25_11
+  srcname: nvitop
+  visiblename: nvitop
+  version: 1.6.0
+  origversion: null
+  status: outdated
+  summary: Interactive NVIDIA-GPU process viewer, the one-stop solution for GPU process management
+  maintainers:
+    - gaetan@glepage.com
+  licenses:
+    - GPL-3.0
 - repo: aur
   srcname: nvitop
   binname: nvitop
@@ -126,10 +137,10 @@
     - gaetan@glepage.com
   licenses:
     - GPL-3.0
-- repo: nix_stable_25_11
+- repo: nix_stable_26_05
   srcname: nvitop
   visiblename: nvitop
-  version: 1.6.0
+  version: 1.7.0
   origversion: null
   status: outdated
   summary: Interactive NVIDIA-GPU process viewer, the one-stop solution for GPU process management
@@ -137,12 +148,12 @@
     - gaetan@glepage.com
   licenses:
     - GPL-3.0
-- repo: nix_stable_26_05
+- repo: nix_stable_26_11
   srcname: nvitop
   visiblename: nvitop
-  version: 1.7.0
+  version: 1.7.2
   origversion: null
-  status: outdated
+  status: newest
   summary: Interactive NVIDIA-GPU process viewer, the one-stop solution for GPU process management
   maintainers:
     - gaetan@glepage.com
