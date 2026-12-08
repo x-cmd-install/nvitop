@@ -47,7 +47,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 7,278 · **Forks**: 257 · **Open issues**: 127 · **Contributors**: 6
+- **Stars**: 7,277 · **Forks**: 257 · **Open issues**: 127 · **Contributors**: 6
 
 ## Totals (cumulative)
 
@@ -57,25 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 0 | 0 | 2 | 0 | 2 | 0 |
-| last60d | 2026-10-07 | 1 | 4 | 4 | 1 | 3 | 0 |
-| 90d | 2026-09-07 | 1 | 4 | 5 | 1 | 3 | 0 |
-| last180d | 2026-06-09 | 2 | 8 | 6 | 3 | 3 | 0 |
-| 360d | 2025-12-11 | 4 | 20 | 10 | 8 | 4 | 0 |
-| last720d | 2024-12-16 | 13 | 43 | 11 | 31 | 9 | 130 |
-
-## Distribution status
-
-Reported by **24** distros on [repology.org](https://repology.org/project/nvitop). **3** are ✅ on the latest upstream release, **20** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `1.5.2` | ⚠️ outdated |
-| Debian 14 | `1.5.2` | ⚠️ outdated |
-| Debian 13 | `1.5.0` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `1.5.2` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `1.3.2` | ⚠️ outdated |
-| Nix unstable | `1.7.2` | ✅ latest |
+| 30d | 2026-11-08 | 0 | 0 | 2 | 0 | 2 | 1 |
+| last60d | 2026-10-09 | 1 | 4 | 4 | 1 | 3 | 11 |
+| 90d | 2026-09-09 | 1 | 4 | 5 | 1 | 3 | 14 |
+| last180d | 2026-06-11 | 2 | 8 | 6 | 3 | 3 | 22 |
+| 360d | 2025-12-13 | 4 | 20 | 10 | 8 | 4 | 49 |
+| last720d | 2024-12-18 | 13 | 43 | 11 | 28 | 9 | 130 |
 
 ## Improve this data
 
@@ -86,4 +73,4 @@ Install metadata for nvitop lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T08:46:58Z._
+_Snapshot: `data/card/261208.yml` · 2026-12-08T13:04:18Z._
