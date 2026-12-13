@@ -47,22 +47,35 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 7,282 · **Forks**: 257 · **Open issues**: 127 · **Contributors**: 6
+- **Stars**: 7,283 · **Forks**: 259 · **Open issues**: 127 · **Contributors**: 6
 
 ## Totals (cumulative)
 
-- **Releases**: 23 · **Merged PRs**: 87 · **Open PRs**: 11 · **Closed issues**: 113 · **Open issues**: 14 · **Commits**: 885
+- **Releases**: 23 · **Merged PRs**: 87 · **Open PRs**: 12 · **Closed issues**: 113 · **Open issues**: 14 · **Commits**: 885
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-12 | 0 | 0 | 2 | 0 | 2 | 3 |
-| last60d | 2026-10-13 | 1 | 4 | 4 | 1 | 3 | 13 |
-| 90d | 2026-09-13 | 1 | 4 | 5 | 1 | 3 | 16 |
-| last180d | 2026-06-15 | 2 | 8 | 6 | 3 | 3 | 24 |
-| 360d | 2025-12-17 | 4 | 18 | 10 | 8 | 4 | 51 |
-| last720d | 2024-12-22 | 13 | 43 | 11 | 28 | 9 | 130 |
+| 30d | 2026-11-13 | 0 | 0 | 3 | 0 | 2 | 3 |
+| last60d | 2026-10-14 | 1 | 4 | 5 | 1 | 3 | 11 |
+| 90d | 2026-09-14 | 1 | 4 | 6 | 1 | 3 | 16 |
+| last180d | 2026-06-16 | 2 | 8 | 7 | 3 | 3 | 23 |
+| 360d | 2025-12-18 | 4 | 18 | 11 | 8 | 4 | 51 |
+| last720d | 2024-12-23 | 13 | 43 | 12 | 28 | 9 | 130 |
+
+## Distribution status
+
+Reported by **24** distros on [repology.org](https://repology.org/project/nvitop). **3** are ✅ on the latest upstream release, **20** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `1.5.2` | ⚠️ outdated |
+| Debian 14 | `1.5.2` | ⚠️ outdated |
+| Debian 13 | `1.5.0` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `1.5.2` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `1.3.2` | ⚠️ outdated |
+| Nix unstable | `1.7.2` | ✅ latest |
 
 ## Improve this data
 
@@ -73,4 +86,4 @@ Install metadata for nvitop lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261212.yml` · 2026-12-12T15:38:07Z._
+_Snapshot: `data/card/261213.yml` · 2026-12-13T15:02:44Z._
