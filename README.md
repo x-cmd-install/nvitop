@@ -14,13 +14,13 @@ x install nvitop
 
 ## Code insight
 
-Total: **23,149** lines of code across **80** files in the top 5 languages.
+Total: **23,799** lines of code across **80** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | Python | 18,949 | 1,147 | 2,750 | 64 |
 | Json | 2,788 | 0 | 0 | 1 |
-| Sh | 633 | 105 | 83 | 2 |
+| Sh | 1,283 | 137 | 129 | 2 |
 | ReStructuredText | 286 | 0 | 102 | 11 |
 | Toml | 273 | 18 | 22 | 2 |
 
@@ -43,26 +43,26 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v1.7.2` (2026-10-26)
-- **Last commit**: 2026-12-11
+- **Last commit**: 2026-12-17
 
 ## Popularity
 
-- **Stars**: 7,285 · **Forks**: 259 · **Open issues**: 127 · **Contributors**: 6
+- **Stars**: 7,286 · **Forks**: 259 · **Open issues**: 127 · **Contributors**: 6
 
 ## Totals (cumulative)
 
-- **Releases**: 23 · **Merged PRs**: 87 · **Open PRs**: 13 · **Closed issues**: 113 · **Open issues**: 14 · **Commits**: 885
+- **Releases**: 23 · **Merged PRs**: 87 · **Open PRs**: 13 · **Closed issues**: 113 · **Open issues**: 14 · **Commits**: 886
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-16 | 0 | 0 | 3 | 0 | 2 | 3 |
-| last60d | 2026-10-17 | 1 | 3 | 6 | 1 | 3 | 11 |
-| 90d | 2026-09-17 | 1 | 4 | 7 | 1 | 3 | 16 |
-| last180d | 2026-06-19 | 2 | 8 | 8 | 3 | 3 | 23 |
-| 360d | 2025-12-21 | 4 | 18 | 11 | 8 | 4 | 51 |
-| last720d | 2024-12-26 | 13 | 43 | 13 | 28 | 9 | 130 |
+| 30d | 2026-11-17 | 0 | 0 | 3 | 0 | 2 | 4 |
+| last60d | 2026-10-18 | 1 | 3 | 6 | 1 | 3 | 12 |
+| 90d | 2026-09-18 | 1 | 4 | 7 | 1 | 3 | 17 |
+| last180d | 2026-06-20 | 2 | 8 | 8 | 3 | 3 | 24 |
+| 360d | 2025-12-22 | 4 | 18 | 11 | 8 | 4 | 52 |
+| last720d | 2024-12-27 | 13 | 43 | 13 | 28 | 9 | 131 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for nvitop lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261216.yml` · 2026-12-16T14:21:25Z._
+_Snapshot: `data/card/261217.yml` · 2026-12-17T09:57:46Z._
