@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-17 | 0 | 0 | 3 | 0 | 2 | 4 |
-| last60d | 2026-10-18 | 1 | 3 | 6 | 1 | 3 | 12 |
-| 90d | 2026-09-18 | 1 | 4 | 7 | 1 | 3 | 17 |
-| last180d | 2026-06-20 | 2 | 8 | 8 | 3 | 3 | 24 |
-| 360d | 2025-12-22 | 4 | 18 | 11 | 8 | 4 | 52 |
-| last720d | 2024-12-27 | 13 | 43 | 13 | 28 | 9 | 131 |
+| 30d | 2026-11-18 | 0 | 0 | 3 | 0 | 2 | 4 |
+| last60d | 2026-10-19 | 1 | 3 | 6 | 1 | 3 | 12 |
+| 90d | 2026-09-19 | 1 | 4 | 7 | 1 | 3 | 17 |
+| last180d | 2026-06-21 | 2 | 8 | 8 | 3 | 3 | 24 |
+| 360d | 2025-12-23 | 4 | 18 | 11 | 8 | 4 | 52 |
+| last720d | 2024-12-28 | 13 | 43 | 13 | 28 | 9 | 131 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for nvitop lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261217.yml` · 2026-12-17T09:57:46Z._
+_Snapshot: `data/card/261218.yml` · 2026-12-18T05:54:17Z._
