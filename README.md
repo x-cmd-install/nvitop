@@ -14,13 +14,13 @@ x install nvitop
 
 ## Code insight
 
-Total: **23,799** lines of code across **80** files in the top 5 languages.
+Total: **23,882** lines of code across **80** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | Python | 18,949 | 1,147 | 2,750 | 64 |
 | Json | 2,788 | 0 | 0 | 1 |
-| Sh | 1,283 | 137 | 129 | 2 |
+| Sh | 1,366 | 143 | 133 | 2 |
 | ReStructuredText | 286 | 0 | 102 | 11 |
 | Toml | 273 | 18 | 22 | 2 |
 
@@ -43,7 +43,7 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v1.7.2` (2026-10-26)
-- **Last commit**: 2026-12-17
+- **Last commit**: 2026-12-19
 
 ## Popularity
 
@@ -51,18 +51,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 23 · **Merged PRs**: 87 · **Open PRs**: 13 · **Closed issues**: 113 · **Open issues**: 14 · **Commits**: 886
+- **Releases**: 23 · **Merged PRs**: 87 · **Open PRs**: 14 · **Closed issues**: 113 · **Open issues**: 14 · **Commits**: 887
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-18 | 0 | 0 | 3 | 0 | 2 | 4 |
-| last60d | 2026-10-19 | 1 | 3 | 6 | 1 | 3 | 12 |
-| 90d | 2026-09-19 | 1 | 4 | 7 | 1 | 3 | 17 |
-| last180d | 2026-06-21 | 2 | 8 | 8 | 3 | 3 | 24 |
-| 360d | 2025-12-23 | 4 | 18 | 11 | 8 | 4 | 52 |
-| last720d | 2024-12-28 | 13 | 43 | 13 | 28 | 9 | 131 |
+| 30d | 2026-11-19 | 0 | 0 | 4 | 0 | 2 | 5 |
+| last60d | 2026-10-20 | 1 | 3 | 7 | 1 | 3 | 13 |
+| 90d | 2026-09-20 | 1 | 4 | 8 | 1 | 3 | 18 |
+| last180d | 2026-06-22 | 2 | 7 | 9 | 3 | 3 | 25 |
+| 360d | 2025-12-24 | 4 | 18 | 12 | 8 | 4 | 53 |
+| last720d | 2024-12-29 | 13 | 43 | 14 | 28 | 9 | 132 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for nvitop lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261218.yml` · 2026-12-18T05:54:17Z._
+_Snapshot: `data/card/261219.yml` · 2026-12-19T06:13:56Z._
