@@ -14,12 +14,12 @@ x install nvitop
 
 ## Code insight
 
-Total: **23,882** lines of code across **80** files in the top 5 languages.
+Total: **24,008** lines of code across **80** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 18,949 | 1,147 | 2,750 | 64 |
-| Json | 2,788 | 0 | 0 | 1 |
+| Python | 18,968 | 1,149 | 2,754 | 64 |
+| Json | 2,895 | 0 | 0 | 1 |
 | Sh | 1,366 | 143 | 133 | 2 |
 | ReStructuredText | 286 | 0 | 102 | 11 |
 | Toml | 273 | 18 | 22 | 2 |
@@ -47,22 +47,35 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 7,286 · **Forks**: 259 · **Open issues**: 127 · **Contributors**: 6
+- **Stars**: 7,287 · **Forks**: 258 · **Open issues**: 127 · **Contributors**: 9
 
 ## Totals (cumulative)
 
-- **Releases**: 23 · **Merged PRs**: 87 · **Open PRs**: 14 · **Closed issues**: 113 · **Open issues**: 14 · **Commits**: 887
+- **Releases**: 23 · **Merged PRs**: 92 · **Open PRs**: 8 · **Closed issues**: 113 · **Open issues**: 14 · **Commits**: 893
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-19 | 0 | 0 | 4 | 0 | 2 | 5 |
-| last60d | 2026-10-20 | 1 | 3 | 7 | 1 | 3 | 13 |
-| 90d | 2026-09-20 | 1 | 4 | 8 | 1 | 3 | 18 |
-| last180d | 2026-06-22 | 2 | 7 | 9 | 3 | 3 | 25 |
-| 360d | 2025-12-24 | 4 | 18 | 12 | 8 | 4 | 53 |
-| last720d | 2024-12-29 | 13 | 43 | 14 | 28 | 9 | 132 |
+| 30d | 2026-11-20 | 0 | 3 | 0 | 0 | 2 | 11 |
+| last60d | 2026-10-21 | 1 | 8 | 2 | 1 | 3 | 15 |
+| 90d | 2026-09-21 | 1 | 9 | 2 | 1 | 3 | 24 |
+| last180d | 2026-06-23 | 2 | 12 | 4 | 2 | 3 | 31 |
+| 360d | 2025-12-25 | 4 | 23 | 6 | 8 | 4 | 59 |
+| last720d | 2024-12-30 | 12 | 48 | 8 | 28 | 9 | 136 |
+
+## Distribution status
+
+Reported by **24** distros on [repology.org](https://repology.org/project/nvitop). **3** are ✅ on the latest upstream release, **20** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `1.5.2` | ⚠️ outdated |
+| Debian 14 | `1.5.2` | ⚠️ outdated |
+| Debian 13 | `1.5.0` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `1.5.2` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `1.3.2` | ⚠️ outdated |
+| Nix unstable | `1.7.2` | ✅ latest |
 
 ## Improve this data
 
@@ -73,4 +86,4 @@ Install metadata for nvitop lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261219.yml` · 2026-12-19T06:13:56Z._
+_Snapshot: `data/card/261220.yml` · 2026-12-20T05:35:25Z._
