@@ -51,18 +51,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 23 · **Merged PRs**: 94 · **Open PRs**: 7 · **Closed issues**: 113 · **Open issues**: 14 · **Commits**: 896
+- **Releases**: 23 · **Merged PRs**: 94 · **Open PRs**: 8 · **Closed issues**: 113 · **Open issues**: 14 · **Commits**: 896
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 0 | 4 | 1 | 0 | 0 | 14 |
-| last60d | 2026-10-24 | 1 | 8 | 2 | 1 | 3 | 18 |
-| 90d | 2026-09-24 | 1 | 10 | 3 | 1 | 3 | 27 |
-| last180d | 2026-06-26 | 2 | 13 | 4 | 2 | 3 | 34 |
-| 360d | 2025-12-28 | 4 | 25 | 5 | 8 | 4 | 62 |
-| last720d | 2025-01-02 | 12 | 50 | 7 | 27 | 9 | 139 |
+| 30d | 2026-11-24 | 0 | 4 | 2 | 0 | 0 | 14 |
+| last60d | 2026-10-25 | 1 | 7 | 3 | 1 | 3 | 18 |
+| 90d | 2026-09-25 | 1 | 10 | 4 | 1 | 3 | 27 |
+| last180d | 2026-06-27 | 2 | 13 | 5 | 2 | 3 | 34 |
+| 360d | 2025-12-29 | 4 | 25 | 6 | 8 | 4 | 62 |
+| last720d | 2025-01-03 | 12 | 50 | 8 | 27 | 8 | 139 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for nvitop lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261223.yml` · 2026-12-23T06:56:15Z._
+_Snapshot: `data/card/261224.yml` · 2026-12-24T06:58:43Z._
