@@ -26,11 +26,11 @@ x install nvitop
 
 ## OpenSSF Scorecard 评分
 
-总评分: **4.6 / 10**
+总评分: **4.9 / 10**
 
 评分最低的几项:
 
-- **Code-Review** (0/10) — Found 2/28 approved changesets -- score normalized to 0
+- **Code-Review** (2/10) — Found 8/29 approved changesets -- score normalized to 2
 - **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
 
@@ -57,12 +57,12 @@ x install nvitop
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 0 | 4 | 5 | 0 | 0 | 13 |
-| last60d | 2026-10-31 | 0 | 6 | 5 | 0 | 2 | 16 |
-| 90d | 2026-10-01 | 1 | 10 | 7 | 1 | 3 | 26 |
-| last180d | 2026-07-03 | 2 | 13 | 8 | 2 | 3 | 34 |
-| 360d | 2026-01-04 | 4 | 25 | 9 | 8 | 4 | 61 |
-| last720d | 2025-01-09 | 12 | 50 | 11 | 27 | 8 | 139 |
+| 30d | 2026-12-01 | 0 | 4 | 5 | 0 | 0 | 13 |
+| last60d | 2026-11-01 | 0 | 6 | 5 | 0 | 2 | 16 |
+| 90d | 2026-10-02 | 1 | 10 | 7 | 1 | 3 | 26 |
+| last180d | 2026-07-04 | 2 | 13 | 8 | 2 | 3 | 34 |
+| 360d | 2026-01-05 | 4 | 25 | 9 | 8 | 4 | 61 |
+| last720d | 2025-01-10 | 12 | 50 | 11 | 27 | 8 | 135 |
 
 ## 改进这些数据
 
@@ -73,4 +73,4 @@ nvitop 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261230.yml` · 2026-12-30T07:11:14Z._
+_数据快照: `data/card/261231.yml` · 2026-12-31T07:16:12Z._
