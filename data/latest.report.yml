@@ -7,7 +7,7 @@ about:
   latestVersion: "v1.7.2"
   latestRelease: "v1.7.2"
   latestPrerelease: "v0.11.0"
-  collectedAt: 2027-01-01T07:37:21Z
+  collectedAt: 2027-01-02T07:27:44Z
 timeline:
   created: 2021-01-25
   lastCommit: 2026-12-21
@@ -15,7 +15,7 @@ timeline:
   lastRelease: 2026-10-26
   lastPrerelease: 2022-12-04
 popularity:
-  star: 7296
+  star: 7300
   watcher: 28
   fork: 261
   release: 23
@@ -29,7 +29,7 @@ language:
 totalBytes: 844221
 recent:
   last30d:
-    since: 2026-12-02
+    since: 2026-12-03
     release: 0
     mergedPR: 4
     openPR: 6
@@ -37,7 +37,7 @@ recent:
     openIssue: 0
     commit: 13
   last60d:
-    since: 2026-11-02
+    since: 2026-11-03
     release: 0
     mergedPR: 6
     openPR: 6
@@ -45,7 +45,7 @@ recent:
     openIssue: 2
     commit: 16
   last90d:
-    since: 2026-10-03
+    since: 2026-10-04
     release: 1
     mergedPR: 10
     openPR: 8
@@ -53,7 +53,7 @@ recent:
     openIssue: 3
     commit: 26
   last180d:
-    since: 2026-07-05
+    since: 2026-07-06
     release: 2
     mergedPR: 13
     openPR: 9
@@ -61,7 +61,7 @@ recent:
     openIssue: 3
     commit: 34
   last360d:
-    since: 2026-01-06
+    since: 2026-01-07
     release: 4
     mergedPR: 25
     openPR: 10
@@ -69,7 +69,7 @@ recent:
     openIssue: 4
     commit: 61
   last720d:
-    since: 2025-01-11
+    since: 2025-01-12
     release: 12
     mergedPR: 50
     openPR: 12
@@ -85,7 +85,7 @@ total:
   commit: 896
 ---
 path: /home/runner/.x-repo/github.com/XuehaiPan/nvitop
-collectedAt: 2027-01-01T07:37:23Z
+collectedAt: 2027-01-02T07:27:45Z
 loc:
   Python:
     code: 18999
